@@ -1,0 +1,5 @@
+torch>=2.6,<3
+transformers>=4.40,<6
+datasets>=2.18,<5
+matplotlib>=3.8,<4
+pytest>=8,<10

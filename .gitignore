@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded datasets and Hugging Face caches
+data/
+.cache/
+huggingface/
+
+# Trained weights can be hundreds of megabytes
+checkpoints/*
+!checkpoints/.gitkeep
+*.pt
+*.pth
+
+# Smoke runs and detailed generated records stay local. Small, reviewed
+# full-run evidence can be committed for the portfolio README.
+results/*
+!results/README.md
+!results/*_full_training.json
+!results/*_full_training_curves.png
+!results/*_full_test.json
+!results/*_full_test_confusion.png
+!results/model_comparison.csv
+!results/model_scores.png
+!results/training_time.png
+!results/inference_throughput.png
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
