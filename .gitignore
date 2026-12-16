@@ -22,7 +22,7 @@ checkpoints/*
 # full-run evidence can be committed for the portfolio README.
 results/*
 !results/README.md
-!results/*_full_training.json
+!results/*_full_training_training.json
 !results/*_full_training_curves.png
 !results/*_full_test.json
 !results/*_full_test_confusion.png
@@ -30,6 +30,7 @@ results/*
 !results/model_scores.png
 !results/training_time.png
 !results/inference_throughput.png
+!results/experiment-requirements.txt
 
 # Editors and operating systems
 .idea/

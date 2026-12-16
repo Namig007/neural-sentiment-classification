@@ -1,0 +1,310 @@
+{
+  "model_name": "bilstm",
+  "model_kwargs": {
+    "embedding_dim": 128,
+    "hidden_dim": 128,
+    "dropout": 0.3
+  },
+  "tokenizer_name": "distilbert-base-uncased",
+  "dataset_revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+  "max_length": 256,
+  "seed": 42,
+  "run_type": "full_training",
+  "train_examples": 20000,
+  "validation_examples": 5000,
+  "trainable_parameters": 4171265,
+  "epochs_requested": 6,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "patience": 2,
+  "hardware": {
+    "device": "cuda",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_threads": 1,
+    "gpu": "Tesla T4",
+    "gpu_memory_bytes": 15637086208
+  },
+  "software": {
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92900,
+    "transformers": "5.24.1",
+    "datasets": "4.8.5",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pyarrow": "23.0.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "pytest": "9.2.0"
+  },
+  "checkpoint": "/content/drive/MyDrive/NeuralSentiment/colab-run/checkpoints/bilstm_full_training.pt",
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "accuracy": 0.5921,
+        "precision": 0.5934077079107505,
+        "recall": 0.5851,
+        "f1": 0.5892245720040281,
+        "confusion_matrix": [
+          [
+            5991,
+            4009
+          ],
+          [
+            4149,
+            5851
+          ]
+        ],
+        "loss": 0.6643074981689453,
+        "num_examples": 20000,
+        "elapsed_seconds": 17.61066874400001,
+        "examples_per_second": 1135.675214310873
+      },
+      "validation": {
+        "accuracy": 0.6506,
+        "precision": 0.662916486369537,
+        "recall": 0.6128,
+        "f1": 0.6368738308044066,
+        "confusion_matrix": [
+          [
+            1721,
+            779
+          ],
+          [
+            968,
+            1532
+          ]
+        ],
+        "loss": 0.6225311115264892,
+        "num_examples": 5000,
+        "elapsed_seconds": 3.3986375780000344,
+        "examples_per_second": 1471.1777543936605
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "accuracy": 0.6923,
+        "precision": 0.7016145942545607,
+        "recall": 0.6692,
+        "f1": 0.6850240556863547,
+        "confusion_matrix": [
+          [
+            7154,
+            2846
+          ],
+          [
+            3308,
+            6692
+          ]
+        ],
+        "loss": 0.5822564776420593,
+        "num_examples": 20000,
+        "elapsed_seconds": 16.08055424700001,
+        "examples_per_second": 1243.7382252375537
+      },
+      "validation": {
+        "accuracy": 0.7306,
+        "precision": 0.7350183448838158,
+        "recall": 0.7212,
+        "f1": 0.7280436099333737,
+        "confusion_matrix": [
+          [
+            1850,
+            650
+          ],
+          [
+            697,
+            1803
+          ]
+        ],
+        "loss": 0.5307811363220215,
+        "num_examples": 5000,
+        "elapsed_seconds": 2.2284935920000635,
+        "examples_per_second": 2243.668107437779
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "accuracy": 0.7851,
+        "precision": 0.7907996736026112,
+        "recall": 0.7753,
+        "f1": 0.7829731367400525,
+        "confusion_matrix": [
+          [
+            7949,
+            2051
+          ],
+          [
+            2247,
+            7753
+          ]
+        ],
+        "loss": 0.46353816418647764,
+        "num_examples": 20000,
+        "elapsed_seconds": 16.366245782000078,
+        "examples_per_second": 1222.0273522958084
+      },
+      "validation": {
+        "accuracy": 0.7318,
+        "precision": 0.8324727481353987,
+        "recall": 0.5804,
+        "f1": 0.6839500353523451,
+        "confusion_matrix": [
+          [
+            2208,
+            292
+          ],
+          [
+            1049,
+            1451
+          ]
+        ],
+        "loss": 0.5445083795547485,
+        "num_examples": 5000,
+        "elapsed_seconds": 2.2916397190000453,
+        "examples_per_second": 2181.843838080161
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "accuracy": 0.8222,
+        "precision": 0.8268411442483262,
+        "recall": 0.8151,
+        "f1": 0.8209285930103737,
+        "confusion_matrix": [
+          [
+            8293,
+            1707
+          ],
+          [
+            1849,
+            8151
+          ]
+        ],
+        "loss": 0.40020528316497805,
+        "num_examples": 20000,
+        "elapsed_seconds": 16.09734678299992,
+        "examples_per_second": 1242.4407742225937
+      },
+      "validation": {
+        "accuracy": 0.7838,
+        "precision": 0.7727797001153403,
+        "recall": 0.804,
+        "f1": 0.7880807684767693,
+        "confusion_matrix": [
+          [
+            1909,
+            591
+          ],
+          [
+            490,
+            2010
+          ]
+        ],
+        "loss": 0.4587489092350006,
+        "num_examples": 5000,
+        "elapsed_seconds": 3.5558705949999876,
+        "examples_per_second": 1406.1254104777165
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "accuracy": 0.82995,
+        "precision": 0.828930316020337,
+        "recall": 0.8315,
+        "f1": 0.83021316958714,
+        "confusion_matrix": [
+          [
+            8284,
+            1716
+          ],
+          [
+            1685,
+            8315
+          ]
+        ],
+        "loss": 0.3703360043287277,
+        "num_examples": 20000,
+        "elapsed_seconds": 16.93906065500005,
+        "examples_per_second": 1180.7030157895106
+      },
+      "validation": {
+        "accuracy": 0.8026,
+        "precision": 0.8526806526806526,
+        "recall": 0.7316,
+        "f1": 0.78751345532831,
+        "confusion_matrix": [
+          [
+            2184,
+            316
+          ],
+          [
+            671,
+            1829
+          ]
+        ],
+        "loss": 0.4395570147514343,
+        "num_examples": 5000,
+        "elapsed_seconds": 2.176741914000104,
+        "examples_per_second": 2297.010944587233
+      }
+    },
+    {
+      "epoch": 6,
+      "train": {
+        "accuracy": 0.8905,
+        "precision": 0.8921470174733882,
+        "recall": 0.8884,
+        "f1": 0.8902695660887865,
+        "confusion_matrix": [
+          [
+            8926,
+            1074
+          ],
+          [
+            1116,
+            8884
+          ]
+        ],
+        "loss": 0.2694220396995544,
+        "num_examples": 20000,
+        "elapsed_seconds": 16.23373725400006,
+        "examples_per_second": 1232.0021993131566
+      },
+      "validation": {
+        "accuracy": 0.8102,
+        "precision": 0.7814882032667877,
+        "recall": 0.8612,
+        "f1": 0.8194100856327309,
+        "confusion_matrix": [
+          [
+            1898,
+            602
+          ],
+          [
+            347,
+            2153
+          ]
+        ],
+        "loss": 0.4194939450263977,
+        "num_examples": 5000,
+        "elapsed_seconds": 2.2173496570001134,
+        "examples_per_second": 2254.944313457796
+      }
+    }
+  ],
+  "best_epoch": 6,
+  "best_validation_loss": 0.4194939450263977,
+  "epochs_completed": 6,
+  "stopped_early": false,
+  "training_seconds": 115.45009330899995,
+  "checkpoint_size_bytes": 16689631
+}

@@ -1,0 +1,82 @@
+{
+  "model_name": "bilstm",
+  "evaluation_type": "full_test",
+  "evaluation_split": "test",
+  "batch_size": 16,
+  "max_length": 256,
+  "seed": 42,
+  "tokenizer_name": "distilbert-base-uncased",
+  "dataset_revision": "e6281661ce1c48d982bc483cf8a173c1bbeb5d31",
+  "training_hardware": {
+    "device": "cuda",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_threads": 1,
+    "gpu": "Tesla T4",
+    "gpu_memory_bytes": 15637086208
+  },
+  "training_software": {
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92900,
+    "transformers": "5.24.1",
+    "datasets": "4.8.5",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pyarrow": "23.0.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "pytest": "9.2.0"
+  },
+  "timing_method": "Batched evaluation includes data loading, device transfers, model forward passes, and loss computation. Tokenization and metric aggregation are excluded. CUDA is synchronized before and after timing.",
+  "hardware": {
+    "device": "cuda",
+    "cpu": "Intel(R) Xeon(R) CPU @ 2.00GHz",
+    "cpu_threads": 1,
+    "gpu": "Tesla T4",
+    "gpu_memory_bytes": 15637086208
+  },
+  "software": {
+    "os": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "cuda": "13.0",
+    "cudnn": 92900,
+    "transformers": "5.24.1",
+    "datasets": "4.8.5",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pyarrow": "23.0.1",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "pytest": "9.2.0"
+  },
+  "test_examples": 25000,
+  "checkpoint_run_type": "full_training",
+  "checkpoint": "/content/drive/MyDrive/NeuralSentiment/colab-run/checkpoints/bilstm_full_training.pt",
+  "checkpoint_size_bytes": 16689631,
+  "trainable_parameters": 4171265,
+  "training_seconds": 115.45009330899995,
+  "inference_seconds": 20.8167223129999,
+  "accuracy": 0.80524,
+  "precision": 0.7760254648050351,
+  "recall": 0.85816,
+  "f1": 0.8150286821410933,
+  "confusion_matrix": [
+    [
+      9404,
+      3096
+    ],
+    [
+      1773,
+      10727
+    ]
+  ],
+  "loss": 0.44363004724502564,
+  "num_examples": 25000,
+  "elapsed_seconds": 20.8167223129999,
+  "examples_per_second": 1200.9575582601528
+}
